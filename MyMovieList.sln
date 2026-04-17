@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32126.315
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyMovieList.Common", "MyMovieList.Common\MyMovieList.Common.csproj", "{13C3C32D-C044-4112-BBD4-1F0D2EA9BE54}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyMovieList.Repository", "MyMovieList.Repository\MyMovieList.Repository.csproj", "{A0524526-EE92-4D13-BA1C-3023AC986014}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyMovieList.Repository.Test", "MyMovieList.Repository.Test\MyMovieList.Repository.Test.csproj", "{0026B65C-89FA-4BBA-AD23-E8374AFB413D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyMovieList.Business", "MyMovieList.Business\MyMovieList.Business.csproj", "{34B25386-A388-4D4F-B7AE-126C744A3538}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyMovieList.Api_CustomAuthentication", "MyMovieList.Api_CustomAuthentication\MyMovieList.Api_CustomAuthentication.csproj", "{D8493389-3C0D-4D3F-9DE2-25C96ABD7957}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{7AAC0771-91EA-40E2-879F-FC930AF420FF}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13C3C32D-C044-4112-BBD4-1F0D2EA9BE54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13C3C32D-C044-4112-BBD4-1F0D2EA9BE54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13C3C32D-C044-4112-BBD4-1F0D2EA9BE54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13C3C32D-C044-4112-BBD4-1F0D2EA9BE54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0524526-EE92-4D13-BA1C-3023AC986014}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0524526-EE92-4D13-BA1C-3023AC986014}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0524526-EE92-4D13-BA1C-3023AC986014}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0524526-EE92-4D13-BA1C-3023AC986014}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0026B65C-89FA-4BBA-AD23-E8374AFB413D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0026B65C-89FA-4BBA-AD23-E8374AFB413D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0026B65C-89FA-4BBA-AD23-E8374AFB413D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0026B65C-89FA-4BBA-AD23-E8374AFB413D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34B25386-A388-4D4F-B7AE-126C744A3538}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34B25386-A388-4D4F-B7AE-126C744A3538}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34B25386-A388-4D4F-B7AE-126C744A3538}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34B25386-A388-4D4F-B7AE-126C744A3538}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8493389-3C0D-4D3F-9DE2-25C96ABD7957}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8493389-3C0D-4D3F-9DE2-25C96ABD7957}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8493389-3C0D-4D3F-9DE2-25C96ABD7957}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8493389-3C0D-4D3F-9DE2-25C96ABD7957}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12F6ECAF-D43D-4E3A-A2E0-5DA801A788DA}
+	EndGlobalSection
+EndGlobal

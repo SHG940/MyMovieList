@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MyMovieList.Common\MyMovieList.Common.csproj" />
+    <ProjectReference Include="..\MyMovieList.Repository\MyMovieList.Repository.csproj" />
+  </ItemGroup>
+
+</Project>
